@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Sort order for Nengee -->
+<SortOrder>
+	<rules level="1">
+		<rule str="a" rank="1"/>
+		<rule str="b" rank="2"/>
+		<rule str="d" rank="3"/>
+		<rule str="e" rank="4"/>
+		<rule str="f" rank="5"/>
+		<rule str="g" rank="6"/>
+		<rule str="h" rank="7"/>
+		<rule str="i" rank="8"/>
+		<rule str="k" rank="9"/>
+		<rule str="l" rank="10"/>
+		<rule str="m" rank="11"/>
+		<rule str="n" rank="12"/>
+		<rule str="o" rank="13"/>
+		<rule str="p" rank="14"/>
+		<rule str="s" rank="15"/>
+		<rule str="t" rank="16"/>
+		<rule str="u" rank="17"/>
+		<rule str="v" rank="18"/>
+		<rule str="w" rank="19"/>
+		<rule str="y" rank="20"/>
+	</rules>
+</SortOrder>
